@@ -1,0 +1,76 @@
+.resume {
+  padding: 80px 10%;
+  background: #fff;
+  position: relative;
+}
+
+/* HEADER */
+.resume-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+/* CONTAINER */
+.resume-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+/* 🔥 SINGLE CONTINUOUS TIMELINE LINE */
+.timeline-line {
+  position: absolute;
+  left: 28%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #b08968;
+  opacity: 0.4;
+}
+
+/* EACH BLOCK */
+.resume-item {
+  display: flex;
+  gap: 60px;
+}
+
+/* LEFT SIDE */
+.resume-left {
+  width: 28%;
+}
+
+.resume-left h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.resume-left span {
+  color: #b08968;
+}
+
+/* RIGHT SIDE */
+.resume-right {
+  width: 72%;
+}
+
+.resume-right ul {
+  list-style: none;
+  padding: 0;
+}
+
+.resume-right li {
+  margin-bottom: 12px;
+  color: #444;
+  line-height: 1.6;
+  position: relative;
+  padding-left: 18px;
+}
+
+/* bullet like Kelly */
+.resume-right li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #b08968;
+}

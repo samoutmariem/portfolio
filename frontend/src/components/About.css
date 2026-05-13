@@ -1,0 +1,121 @@
+
+.about {
+  padding: 80px 10%;
+  background: white;
+  
+}
+.about-header {
+  text-align: center;
+  margin-bottom: 50px;
+
+}
+
+.about-header h2 {
+  font-size: 32px;
+    color: #000;
+
+}
+
+.about-header p {
+  max-width: 700px;
+  margin: auto;
+  margin-top: 10px;
+  color: #b08968;
+}
+
+/* MAIN LAYOUT */
+.about-main {
+  display: flex;
+  gap: 60px;
+  align-items: flex-start; /* important */
+}
+
+/* LEFT IMAGE */
+.about-img {
+  flex: 0 0 320px;
+}
+
+.about-img img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* RIGHT DETAILS (NO OFFSET) */
+.about-details {
+  flex: 1;
+  padding-top: 0; /* ❌ remove any previous spacing */
+}
+
+/* INFO GRID */
+.info-grid {
+  display: flex;
+  gap: 80px;
+}
+
+/* TEXT STYLE */
+.info-box p {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #333;
+}
+
+.info-box strong {
+  color: #000;
+}
+.info-box strong {
+  color: #000;
+}
+.desc {
+  color: #555;
+  line-height: 1.6;
+}
+
+.skills-section {
+  margin-top: 60px;
+}
+
+.skills-section h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.skill-box {
+  background: #f9f6f1;
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 4px solid #b08968;
+}
+
+.skill-box h4 {
+  margin-bottom: 15px;
+}
+
+.skill {
+  margin-bottom: 12px;
+}
+
+.skill span {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.bar {
+  background: #eee;
+  height: 6px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.bar div {
+  height: 100%;
+  background: #b08968;
+  border-radius: 5px;
+}

@@ -1,0 +1,65 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 40px;
+  background-color: #f5f0e6; /* beige elegant */
+  font-family: "Poppins", sans-serif;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Left signature */
+.logo {
+  font-family: 'Great Vibes', cursive;
+  font-size: 32px;
+  color: #2c2c2c;
+  letter-spacing: 2px;
+}
+
+/* Center links */
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #b08968;
+}
+
+/* Right social links */
+.social {
+  display: flex;
+  gap: 15px;
+}
+
+.social a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.social a:hover {
+  color: #b08968;
+}
+.social a {
+  font-size: 20px;
+  color: #333;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  color: #b08968;
+  transform: scale(1.2);
+}
